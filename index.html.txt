@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kitchen Pro Distributors Inc.</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #fff;
+      color: #333;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(90deg, #d32f2f, #b71c1c);
+      color: #fff;
+      padding: 25px 0;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-style: italic;
+      opacity: 0.9;
+    }
+
+    nav {
+      background: #b71c1c;
+      display: flex;
+      justify-content: center;
+      padding: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 18px;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ffeb3b;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: #fafafa;
+    }
+
+    .hero h2 {
+      color: #b71c1c;
+      margin-bottom: 25px;
+      font-size: 1.8rem;
+      text-transform: uppercase;
+    }
+
+    .product-info {
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 30px;
+      background: #fff5f5;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .product-info:hover {
+      transform: translateY(-5px);
+    }
+
+    .product-info img {
+      display: block;
+      margin: 0 auto 20px;
+      width: 300px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .product-info ul {
+      list-style: none;
+      padding: 0;
+      margin: 15px 0;
+      text-align: left;
+    }
+
+    .product-info ul li {
+      margin-bottom: 8px;
+      padding-left: 10px;
+    }
+
+    .product-info h3 {
+      color: #b71c1c;
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    h2.section-title {
+      color: #b71c1c;
+      text-align: center;
+      margin-bottom: 25px;
+      text-transform: uppercase;
+      font-size: 1.6rem;
+    }
+
+    .about, .statement, .faq, .policy, .contact {
+      background: #fafafa;
+      margin-bottom: 35px;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+      transition: 0.3s ease;
+    }
+
+    .about:hover, .statement:hover, .faq:hover, .policy:hover, .contact:hover {
+      transform: scale(1.01);
+    }
+
+    .faq-item {
+      margin-bottom: 15px;
+    }
+
+    footer {
+      background: #d32f2f;
+      color: #fff;
+      text-align: center;
+      padding: 25px;
+      font-size: 0.95rem;
+    }
+
+    footer a {
+      color: #ffeb3b;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.6rem;
+      }
+
+      .product-info img {
+        width: 100%;
+      }
+    }
+    /* --- Product Hero Section Styling --- */
+/* --- Product Section --- */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #fff5f5 0%, #ffeaea 100%);
+}
+
+.hero h2 {
+  color: #b71c1c;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+.product-info {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: wrap;
+  background: #fff;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  max-width: 1000px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+/* --- Image Gallery --- */
+.product-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  width: 350px;
+}
+
+.product-gallery img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* --- Product Details --- */
+.product-details {
+  flex: 1;
+  text-align: left;
+}
+
+.product-details ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.product-details ul li {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  padding-left: 25px;
+  position: relative;
+}
+
+.product-details ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #b71c1c;
+  font-weight: bold;
+}
+
+.product-details h3 {
+  margin-top: 25px;
+  color: #d32f2f;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* --- Responsive Layout --- */
+@media (max-width: 768px) {
+  .product-info {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .product-gallery {
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+  }
+
+  .product-details {
+    text-align: center;
+  }
+
+  .product-details ul li {
+    padding-left: 0;
+  }
+
+  .product-details ul li::before {
+    display: none;
+  }
+}
+
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Kitchen Pro Distributors Inc.</h1>
+    <p>Modern Cooking starts with Kitchen Pro</p>
+  </header>
+
+  <nav>
+    <a href="#product">Product</a>
+    <a href="#statement">Official Statement</a>
+    <a href="#about">About Us</a>
+    <a href="#faq">FAQs</a>
+    <a href="#policy">Policy</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero" id="product">
+  <h2>Kitchen Pro Induction Cooker</h2>
+  <div class="product-info">
+    <div class="product-gallery">
+      <img src="image/8.jpg" alt="Kitchen Pro Induction Cooker 1" />
+      <img src="image/9.jpg" alt="Kitchen Pro Induction Cooker 2" />
+      <img src="image/10.jpg" alt="Kitchen Pro Induction Cooker 3" />
+      <img src="image/11.jpg" alt="Kitchen Pro Induction Cooker 4" />
+    </div>
+
+    <div class="product-details">
+      <ul>
+        <li>Slim design</li>
+        <li>80% more cooking efficiency</li>
+        <li>LED display</li>
+        <li>8 cooking functions: Soup, Braise, Boil, Slow Fire, Fierce Fire, Hot Pot, Deep Fry, Fry</li>
+        <li>Overheat auto cut off</li>
+        <li>High quality ceramic plate</li>
+        <li>Manual cooking power level</li>
+        <li>Timer control</li>
+        <li>1900 wattage</li>
+      </ul>
+      <h3>Price: ₱3,200</h3>
+    </div>
+  </div>
+</section>
+
+
+  <section class="statement" id="statement">
+    <h2 class="section-title">Official Statement</h2>
+    <p>We acknowledge the incident that took place during the live cooking demonstration featuring our Kitchen Pro Induction Cooker. We sincerely apologize for any inconvenience or concern this may have caused.</p><br>
+    <p>After a thorough investigation, we have confirmed that the incident resulted from a technical issue in one demonstration unit, and not a fire as mentioned in circulating posts.</p><br>
+    <p>We want to assure the public that all Kitchen Pro products go through strict safety and quality testing in compliance with DTI, FDA, and ERC standards.</p><br>
+    <p>We deeply regret what happened during the demo. Safety remains our top priority, and we are taking full responsibility to investigate and resolve the issue immediately. We truly appreciate everyone’s understanding as we take steps to prevent this from happening again.</p><br>
+    <p>For any questions or clarifications, please feel free to contact us.</p>
+  </section>
+
+  <section class="about" id="about">
+    <h2 class="section-title">About Us</h2>
+    <p>We are Kitchen Pro Distributor Inc.</p><br>
+    <p>At Kitchen Pro Distributor Inc., we pride ourselves on being more than just a supplier. We serve home cooks, catering professionals, and commercial kitchens alike with high-quality equipment that performs reliably day after day. Our mission is to bring you tools that are built to last, backed by excellent service and trusted by professionals.</p><br>
+    <p>We’ve spent years carefully selecting our product lines, working with manufacturers who uphold strict standards. When you choose from us, you’re choosing durability, performance, and peace of mind. We support you with after-sales service and stand behind our products.</p><br>
+    <p><strong>We are Kitchen Pro. Experience modern cooking.</strong></p>
+  </section>
+
+  <section class="faq" id="faq">
+    <h2 class="section-title">Frequently Asked Questions</h2>
+    <div class="faq-item">
+      <strong>Can I cancel my order?</strong><br>
+      Once payment has been made, you can no longer cancel your order.
+    </div>
+    <div class="faq-item">
+      <strong>Where do you ship?</strong><br>
+      Our delivery services are now available nationwide.
+    </div>
+    <div class="faq-item">
+      <strong>What is your warranty coverage?</strong><br>
+      All items without receipt or any kind of proof will be automatically charged for spare parts replacement. No receipt, no warranty.
+    </div>
+    <div class="faq-item">
+      <strong>How can I track my package?</strong><br>
+      Until our logistics partner is ready with their tracking system online, you may email us for questions regarding your package’s location.
+    </div>
+    <div class="faq-item">
+      <strong>Do you accept returns and refunds?</strong><br>
+      You may request a return if the item is damaged, defective, incorrect, or unused with original packaging. Requests beyond 7 days or with missing packaging/accessories will not be accepted.
+    </div>
+  </section>
+
+  <section class="policy" id="policy">
+    <h2 class="section-title">Privacy Policy</h2>
+    <p>We take appropriate measures and follow recognized industry standards to safeguard your personal information, ensuring it is not lost, misused, or destroyed. Credit card details are encrypted using SSL and stored with AES-256 encryption. While no system is 100% secure, we comply with PCI-DSS and apply additional security practices.</p><br>
+    <h2 class="section-title">Terms and Conditions</h2>
+    <p>Certain sections or materials on this website may have their own terms. When using them, you agree to both their specific terms and these general ones. If there’s any inconsistency, specific terms take precedence.</p><br>
+    <h2 class="section-title">Copyright</h2>
+    <p>All rights to the website and its contents, including text, photographs, and images, are owned by the company or lawfully licensed to it.</p>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <p><strong>Main Service Center</strong></p>
+    <p>Tel: 0066-4116 | Fax: 5576-4773</p>
+    <p>Email: <a href="mailto:KITCHENPRODISTRIBUTORSINC@gmail.com">KITCHENPRODISTRIBUTORSINC@gmail.com</a></p>
+    <p>Address: Blk. 5 Lot 14, Burger Steak St, Teokkboki Park, Barrio Molly, Meycauayan Bulacan</p><br>
+    <p><strong>Follow us:</strong><br>
+      TIKTOK | FACEBOOK | INSTAGRAM | TWITTER | GMAIL
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Kitchen Pro Distributors Inc. | All Rights Reserved</p>
+    <div>
+      <a href="#faq">FAQ's</a> | 
+      <a href="#policy">Privacy Policy</a> | 
+      <a href="#contact">Contact Us</a>
+    </div>
+  </footer>
+
+</body>
+</html>
